@@ -1,0 +1,4 @@
+/home/grom/AK/lab2/cmake/CMakeFiles/calc.dir
+/home/grom/AK/lab2/cmake/CMakeFiles/main.dir
+/home/grom/AK/lab2/cmake/CMakeFiles/edit_cache.dir
+/home/grom/AK/lab2/cmake/CMakeFiles/rebuild_cache.dir
